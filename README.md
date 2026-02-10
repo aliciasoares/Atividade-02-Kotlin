@@ -306,6 +306,21 @@ fun main() {
 }
 ```
 ## 18
+```kotlin
+fun main() {
+    print("insira o valor para a variável A ")
+    var A= readln().toDouble() 
+    print("insira o valor para a variável B ")
+    var B= readln().toDouble()
+    print(" ")
+    var temp= A 
+    A = B
+    B = temp
+    println("Antes da troca: A= $temp; B= $A.")
+    println("Após a troca: A= $A; B= $B") 
+}
+
+```
 ## 19
 ```kotlin
 fun main() {
@@ -323,6 +338,100 @@ fun main() {
     print("O volume da caixa é de $volume  cm")
 }
 ```
-## 19
+## 20
+```kotlin 
+fun main() {
+    fun main() {
+
+    print("Insira um valor inteiro (1 de 2): ")
+    val a = readln().toInt()
+
+    print("Insira um valor inteiro (2 de 2): ")
+    val b = readln().toInt()
+
+    val diferenca = a - b
+    val quadrado_diferenca = diferenca * diferenca
+
+    println("O resultado é $quadrado_diferenca")
+}
+```
+## 21
+
+```kotlin
+fun main() {
+    print("Insira um valor em dólar (US$): ")
+    val valor_em_dolar = readln().toDouble()
+
+    print("Insira o valor da cotação do dólar: ")
+    val cotacao = readln().toDouble()
+    val valor_em_real = valor_em_dolar * cotacao
+
+    println("O valor convertido é de R$ %.2f".format(valor_em_real))
+}
+```
+
+## 22
+
+```kotlin
+fun main() {
+    print("Insira um valor numerico (1/3)" )
+    var a = readln().toInt()
+    print("Insira um valor numerico (2/3)" )
+    var b = readln().toInt()
+    print("Insira um valor numerico (3/3)" )
+    var c = readln().toInt()
+    var quadrado = (a*a) + (b*b) + (c*c)
+    print("O resultado é $quadrado")
+ 
+}
+    
+```
+## 23
+
+```kotlin
+fun main() {
+    print("Insira um valor (1 de 2): ")
+    val a = readln().toDouble()
+
+    print("Insira um valor (2 de 2): ")
+    val b = readln().toDouble()
+
+    println("Adição: $a + $b = ${a + b}")
+    println("Subtração: $a - $b = ${a - b}")
+    println("Multiplicação: $a * $b = ${a * b}")
+    println("Divisão: $a / $b = ${a / b}")
+}
 
 
+```
+## 24
+
+```kotlin
+import kotlin.math.pow
+
+fun main() {
+    print("Insira o valor do raio da esfera (em cm): ")
+    val raio = readln().toDouble()
+    val volume = (4.0 / 3) * 3.14159 * raio.pow(3)
+
+    println("O volume da esfera é de $volume cm cúbicos")
+}
+ 
+
+```
+## 25
+
+```kotlin
+import kotlin.math.pow
+
+fun main() {
+    print("Insira um valor numérico (inteiro) ")
+    var numero = readln().toDouble()
+   
+    val sucessor = numero + 1
+    val antecessor = numero - 1
+    println("O sucessor do número é: $sucessor. " + " E seu antecessor é: $antecessor")
+    
+}
+
+```
