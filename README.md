@@ -1,5 +1,4 @@
-# Atividade-02-Kotlin
-# Lista de Exercícios
+# Lista de Exercícios -Atividade 2
 ## 1
 
 ```kotlin
@@ -149,4 +148,181 @@ fun main() {
 }
 ```
 ## 10
+```kotlin
+import kotlin.math.sqrt
+import kotlin.math.pow
+
+fun main() {
+
+    print("Insira dois valores para o ponto P1 ")
+    var x1 = readln().toDouble()
+    var y1 = readln().toDouble()
+    print("Insira dois valores para o ponto P2 ")
+    var x2 = readln().toInt()
+    var y2 = readln().toInt()
+    
+    val distancia = sqrt((x2 - x1).pow(2) + (y2 - y1).pow(2))
+
+    
+    println("A distância entre os dois pontos é de $distancia")
+    
+    
+}
+```
+
+## 11
+```kotlin
+import kotlin.math.sqrt
+import kotlin.math.pow
+
+fun main() {
+
+    print("Insira um valor para A ")
+    var A = readln().toFloat()
+    print("Insira um valor para B ")
+    var B = readln().toFloat()
+    print("Insira um valor para C ")
+    var C = readln().toFloat()
+    
+    val R = (A + B).pow(2)
+    val S = (B + C).pow(2)
+    
+    val D = (R + S) / 2
+    
+    println("O resultado da expressão é $D")
+       
+}
+```
+## 12
+```kotlin
+import kotlin.math.sqrt
+import kotlin.math.pow
+
+fun main() {
+
+    print("Insira o custo de fábrica do seu carro ")
+    val custo_fabrica = readln().toFloat()
+    val perc_distribuidor = 0.28f
+    val perc_impostos = 0.45f 
+   
+    val valor_distribuidor = custo_fabrica * perc_distribuidor
+    
+    val valor_impostos = custo_fabrica * perc_impostos
+    
+    val custo_carro = custo_fabrica + valor_impostos + valor_distribuidor
+    
+    println("O custo do carro será de R$ $custo_carro ")
+    
+    
+}
+```
+## 13
+```kotlin
+fun main() {
+
+    print("Insira valores para os coeficientes a, b, c, d, e, e f ")
+    val a = readln().toFloat()
+    val b = readln().toFloat()
+    val c = readln().toFloat()
+    val d = readln().toFloat()
+    val e = readln().toFloat()
+    val f = readln().toFloat()
+    
+    val x = ((c * e) - (b * f)) / ((a * e) - (b * d))
+    val y = ((a * f) - (c * d)) / ((a * e) - (b * d))
+    println("Os valores de x e y são, respectivamente: $x, e $y")
+    
+    
+}
+```
+## 14
+
+```kotlin
+fun main() {
+
+    print("Insira o valor atual do seu salário: ")
+    val salario = readln().toFloat()
+
+    val salario_final = salario * 1.25f
+
+    println("O novo salário dos funcionários a partir do mês que vem será de R$ $salario_final")
+}
+```
+## 15 
+```kotlin
+fun main() {
+
+    print("Insira o valor atual do salário do funcionário: ")
+    val salario = readln().toFloat()
+
+    print("Insira o percentual de aumento desejado (apenas o número) ")
+    val percentual = readln().toFloat()
+
+    val salario_final = salario * (1 + percentual / 100)
+
+    println("O novo salário do funcionário será de R$ $salario_final")
+}
+```
+
+## 16 
+```kotlin
+fun main() {
+
+    print("Insira o ano de nascimento: ")
+    val ano_nascimento = readln().toInt()
+
+    print("Insira o ano atual: ")
+    val ano_atual = readln().toInt()
+
+    val idade_anos = ano_atual - ano_nascimento
+
+    val idade_meses = idade_anos * 12
+    val idade_dias = idade_anos * 365
+    val idade_semanas = idade_dias / 7
+
+    println("Você tem: $idade_anos anos")
+    println("$idade_meses meses")
+    println("$idade_dias dias")
+    println(" e $idade_semanas semanas")
+}
+```
+## 17
+```kotlin
+fun main() {
+
+    print("Qual o peso do saco de ração? (em kg) ")
+    val peso_saco_kg = readln().toDouble()
+
+    print("Quantas gramas são fornecidas para cada gato por dia? ")
+    val racao_por_gato_g = readln().toDouble()
+
+    val consumo_diario_g = racao_por_gato_g * 2  
+    val consumo_total_5_dias_g = consumo_diario_g * 5
+
+    val restante_g = (peso_saco_kg * 1000) - consumo_total_5_dias_g
+    val restante_kg = restante_g / 1000  
+
+    println("Após 5 dias, restarão %.2f kg de ração no saco".format(restante_kg))
+}
+```
+## 18
+## 19
+```kotlin
+fun main() {
+
+    print("Insira a altura da caixa(Em cm) ")
+    var altura = readln().toFloat()
+    
+    print("Insira a largura da caixa(Em cm) ")
+    var largura = readln().toFloat()
+    
+    print("Insira o comprimento da caixa(Em cm) ")
+    var comprimento = readln().toFloat()
+    var volume = altura * largura * comprimento
+    
+    print("O volume da caixa é de $volume  cm")
+}
+```
+## 19
+
 
